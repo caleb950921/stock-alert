@@ -1,0 +1,5 @@
+.env
+sent.json
+log.txt
+history.csv
+__pycache__/

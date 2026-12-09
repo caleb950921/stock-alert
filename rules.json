@@ -1,0 +1,8 @@
+[
+  {"name": "台積電跌破 2100", "code": "2330", "type": "price_below", "value": 2200},
+  {"name": "鴻海漲破 220", "code": "2317", "type": "price_above", "value": 220},
+  {"name": "0050 單日跌超過 2%", "code": "0050", "type": "change_pct_below", "value": -2},
+  {"name": "鴻海單日漲超過 3%", "code": "2317", "type": "change_pct_above", "value": 3},
+  {"name": "台積電站上 5 日均線", "code": "2330", "type": "above_ma", "value": 5},
+  {"name": "台積電爆量（大於 5 日均量 1.5 倍）", "code": "2330", "type": "volume_spike", "value": 1.5}
+]
